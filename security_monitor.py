@@ -33,8 +33,15 @@ GRAPH_PNG_FILE = "threat_graph.png"
 CVSS_THRESHOLD = 7.0
 DNS_THRESHOLD = 5
 
-EMAIL_TO = "soc@example.com"
-TELEGRAM_TO = "@soc_channel"
+EMAIL_TO = "v8648088@gmail.com"
+TELEGRAM_TO = "@v8648088"
+
+# --- Загрузка ключа из файла .env ---
+if os.path.exists(".env"):
+    with open(".env", "r", encoding="utf-8") as f:
+        for line in f:
+            if line.startswith("VULNERS_API_KEY="):
+                os.environ["VULNERS_API_KEY"] = line.strip().split("=", 1)[1]
 
 VULNERS_API_KEY = os.getenv("VULNERS_API_KEY", "")
 
@@ -456,14 +463,12 @@ def respond_to_threats(threats):
             action = "block_ip"
             message = (
                 f"Имитация блокировки IP {threat.get('indicator')}. "
-                f"Уведомление отправлено в Telegram {TELEGRAM_TO} / на email {EMAIL_TO}."
-            )
+                      )
         else:
             action = "notify"
             message = (
                 f"Уведомление об уязвимости {threat.get('indicator')} "
-                f"отправлено в Telegram {TELEGRAM_TO} / на email {EMAIL_TO}."
-            )
+                      )
 
         print(f"[РЕАГИРОВАНИЕ] {message}")
 

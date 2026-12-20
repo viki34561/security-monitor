@@ -1,8 +1,5 @@
 timestamp,source,type,indicator,description,severity_score
-2026-12-20T20:54:07.422386+00:00,vulners,vulnerability,CVE-2024-1001,Remote Code Execution in DemoCMS,9.8
-2026-12-21T09:00:01.000000+0000,suricata_logs,network_alert,192.168.10.15,ET EXPLOIT SMB Brute Force; destination=10.0.0.8:445,9.0
-2026-12-21T09:02:35.000000+0000,suricata_logs,network_alert,198.51.100.23,ET WEB_SERVER SQL Injection Attempt; destination=10.0.0.9:80,9.0
-2026-12-20T20:54:07.422531+00:00,vulners,vulnerability,CVE-2024-1002,SQL Injection in DemoShop,8.6
-2026-12-20T20:54:07.422616+00:00,vulners,vulnerability,CVE-2024-1003,Privilege Escalation in DemoKernel,7.8
-2026-12-20T20:54:07.420765+00:00,suricata_logs,suspicious_dns,192.168.10.88,Слишком много DNS-запросов: 6,7.5
-2026-12-21T09:01:10.000000+0000,suricata_logs,network_alert,203.0.113.77,ET SCAN SSH Brute Force; destination=10.0.0.8:22,7.0
+2026-12-21T09:00:01.000000+0000,suricata_logs,network_alert,192.168.10.15,ET EXPLOIT SMB Brute Force; dest=10.0.0.8:445,9.0
+2026-12-21T09:02:35.000000+0000,suricata_logs,network_alert,198.51.100.23,ET WEB_SERVER SQL Injection Attempt; dest=10.0.0.9:80,9.0
+2026-12-20T22:57:35.429130+00:00,suricata_logs,suspicious_dns,192.168.10.88,Слишком много DNS-запросов: 6,7.5
+2026-12-21T09:01:10.000000+0000,suricata_logs,network_alert,203.0.113.77,ET SCAN SSH Brute Force; dest=10.0.0.8:22,7.0

@@ -1,0 +1,26 @@
+[
+  {
+    "id": "CVE-2024-1001",
+    "title": "Remote Code Execution in DemoCMS",
+    "cvss": 9.8,
+    "exploit_available": true
+  },
+  {
+    "id": "CVE-2024-1002",
+    "title": "SQL Injection in DemoShop",
+    "cvss": 8.6,
+    "exploit_available": true
+  },
+  {
+    "id": "CVE-2024-1003",
+    "title": "Privilege Escalation in DemoKernel",
+    "cvss": 7.8,
+    "exploit_available": false
+  },
+  {
+    "id": "CVE-2024-1004",
+    "title": "Cross-Site Scripting in DemoForum",
+    "cvss": 6.1,
+    "exploit_available": false
+  }
+]

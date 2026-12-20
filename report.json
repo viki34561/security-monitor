@@ -1,0 +1,135 @@
+{
+  "generated_at": "2026-12-20T20:54:07.425097+00:00",
+  "sources": [
+    "suricata_logs",
+    "vulners_data"
+  ],
+  "summary": {
+    "total_threats": 7,
+    "threats_by_source": {
+      "suricata_logs": 4,
+      "vulners": 3
+    },
+    "threats_by_type": {
+      "vulnerability": 3,
+      "network_alert": 3,
+      "suspicious_dns": 1
+    }
+  },
+  "threats": [
+    {
+      "timestamp": "2026-12-20T20:54:07.422386+00:00",
+      "source": "vulners",
+      "type": "vulnerability",
+      "indicator": "CVE-2024-1001",
+      "description": "Remote Code Execution in DemoCMS",
+      "severity_score": 9.8
+    },
+    {
+      "timestamp": "2026-12-21T09:00:01.000000+0000",
+      "source": "suricata_logs",
+      "type": "network_alert",
+      "indicator": "192.168.10.15",
+      "description": "ET EXPLOIT SMB Brute Force; destination=10.0.0.8:445",
+      "severity_score": 9.0
+    },
+    {
+      "timestamp": "2026-12-21T09:02:35.000000+0000",
+      "source": "suricata_logs",
+      "type": "network_alert",
+      "indicator": "198.51.100.23",
+      "description": "ET WEB_SERVER SQL Injection Attempt; destination=10.0.0.9:80",
+      "severity_score": 9.0
+    },
+    {
+      "timestamp": "2026-12-20T20:54:07.422531+00:00",
+      "source": "vulners",
+      "type": "vulnerability",
+      "indicator": "CVE-2024-1002",
+      "description": "SQL Injection in DemoShop",
+      "severity_score": 8.6
+    },
+    {
+      "timestamp": "2026-12-20T20:54:07.422616+00:00",
+      "source": "vulners",
+      "type": "vulnerability",
+      "indicator": "CVE-2024-1003",
+      "description": "Privilege Escalation in DemoKernel",
+      "severity_score": 7.8
+    },
+    {
+      "timestamp": "2026-12-20T20:54:07.420765+00:00",
+      "source": "suricata_logs",
+      "type": "suspicious_dns",
+      "indicator": "192.168.10.88",
+      "description": "Слишком много DNS-запросов: 6",
+      "severity_score": 7.5
+    },
+    {
+      "timestamp": "2026-12-21T09:01:10.000000+0000",
+      "source": "suricata_logs",
+      "type": "network_alert",
+      "indicator": "203.0.113.77",
+      "description": "ET SCAN SSH Brute Force; destination=10.0.0.8:22",
+      "severity_score": 7.0
+    }
+  ],
+  "actions": [
+    {
+      "timestamp": "2026-12-20T20:54:07.422744+00:00",
+      "source": "vulners",
+      "type": "vulnerability",
+      "indicator": "CVE-2024-1001",
+      "action": "notify",
+      "message": "Уведомление об уязвимости CVE-2024-1001 отправлено в Telegram @soc_channel / на email soc@example.com."
+    },
+    {
+      "timestamp": "2026-12-20T20:54:07.422771+00:00",
+      "source": "suricata_logs",
+      "type": "network_alert",
+      "indicator": "192.168.10.15",
+      "action": "block_ip",
+      "message": "Имитация блокировки IP 192.168.10.15. Уведомление отправлено в Telegram @soc_channel / на email soc@example.com."
+    },
+    {
+      "timestamp": "2026-12-20T20:54:07.422782+00:00",
+      "source": "suricata_logs",
+      "type": "network_alert",
+      "indicator": "198.51.100.23",
+      "action": "block_ip",
+      "message": "Имитация блокировки IP 198.51.100.23. Уведомление отправлено в Telegram @soc_channel / на email soc@example.com."
+    },
+    {
+      "timestamp": "2026-12-20T20:54:07.422793+00:00",
+      "source": "vulners",
+      "type": "vulnerability",
+      "indicator": "CVE-2024-1002",
+      "action": "notify",
+      "message": "Уведомление об уязвимости CVE-2024-1002 отправлено в Telegram @soc_channel / на email soc@example.com."
+    },
+    {
+      "timestamp": "2026-12-20T20:54:07.422803+00:00",
+      "source": "vulners",
+      "type": "vulnerability",
+      "indicator": "CVE-2024-1003",
+      "action": "notify",
+      "message": "Уведомление об уязвимости CVE-2024-1003 отправлено в Telegram @soc_channel / на email soc@example.com."
+    },
+    {
+      "timestamp": "2026-12-20T20:54:07.422812+00:00",
+      "source": "suricata_logs",
+      "type": "suspicious_dns",
+      "indicator": "192.168.10.88",
+      "action": "block_ip",
+      "message": "Имитация блокировки IP 192.168.10.88. Уведомление отправлено в Telegram @soc_channel / на email soc@example.com."
+    },
+    {
+      "timestamp": "2026-12-20T20:54:07.422821+00:00",
+      "source": "suricata_logs",
+      "type": "network_alert",
+      "indicator": "203.0.113.77",
+      "action": "block_ip",
+      "message": "Имитация блокировки IP 203.0.113.77. Уведомление отправлено в Telegram @soc_channel / на email soc@example.com."
+    }
+  ]
+}
